@@ -275,3 +275,9 @@ The action builds semantic indexes stored in `.doc-index/`:
 - **Folder Indexes** — AI-generated summaries of each documentation folder, including per-file descriptions. The LLM selects relevant files directly from these descriptions without loading the actual file content, reducing API calls and runtime.
 
 Indexes are automatically submitted via a PR to your main branch and shared across all PRs once merged, reducing runtime from ~20 minutes to ~4 minutes on large projects.
+## Local Development
+
+Install dependencies using:
+
+```bash
+uv sync --extra dev
